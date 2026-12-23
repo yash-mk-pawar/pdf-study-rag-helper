@@ -1,5 +1,6 @@
 PDF_FILES = [
     "study_pdfs/MCP_Server_and_Prompt_Engineering_Complete_Notes.pdf",
+    "Prompt.pdf",
 ]
 
 CHROMA_PERSIST_DIR = "./chroma_study_db"
