@@ -1,0 +1,23 @@
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+my_venv/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local generated ChromaDB store
+chroma_study_db/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Jupyter Notebooks
+*.ipynb
+.ipynb_checkpoints/
